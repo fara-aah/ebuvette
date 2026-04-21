@@ -22,14 +22,7 @@
   --font-main:'Sora',sans-serif;--font-ar:'Tajawal',sans-serif;
 }
 body{font-family:var(--font-main);background:var(--bg);color:var(--text);min-height:100vh;font-size:14px;line-height:1.6}
- 
-/* ─── HEADER ─────────────────────────────────────────────── */
-.header{
-  background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);
-  color:#fff;padding:0 28px;display:flex;align-items:center;
-  justify-content:space-between;height:60px;position:sticky;top:0;z-index:200;
-  box-shadow:0 2px 16px rgba(0,0,0,0.15)
-}
+.header{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);color:#fff;padding:0 28px;display:flex;align-items:center;justify-content:space-between;height:60px;position:sticky;top:0;z-index:200;box-shadow:0 2px 16px rgba(0,0,0,0.15)}
 .logo{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:600;letter-spacing:-0.5px}
 .logo span{color:var(--accent-light)}
 .logo-icon{width:36px;height:36px;background:var(--accent);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px}
@@ -38,45 +31,16 @@ body{font-family:var(--font-main);background:var(--bg);color:var(--text);min-hei
 .btn-nav:hover{background:rgba(255,255,255,0.22)}
 .btn-nav.active{background:var(--accent);color:var(--primary-dark);font-weight:600}
 .lang-btn{background:rgba(255,255,255,0.15);border:1.5px solid rgba(255,255,255,0.35);color:#fff;padding:6px 14px;border-radius:20px;cursor:pointer;font-size:12px;font-weight:600;font-family:var(--font-main)}
-.lang-btn:hover{background:rgba(255,255,255,0.25)}
-.admin-badge{background:var(--accent);color:var(--primary-dark);padding:4px 12px;border-radius:16px;font-size:12px;font-weight:600;display:flex;align-items:center;gap:5px}
+.admin-badge{background:var(--accent);color:var(--primary-dark);padding:4px 12px;border-radius:16px;font-size:12px;font-weight:600}
+.logout-btn{background:var(--danger-bg);color:var(--danger);border:1px solid #f0a0a0;border-radius:8px;padding:7px 14px;font-size:12px;font-weight:600;cursor:pointer;font-family:var(--font-main)}
 .main{padding:28px 24px;max-width:820px;margin:0 auto}
- 
-/* ─── HERO ───────────────────────────────────────────────── */
-.hero{
-  background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);
-  border-radius:var(--radius-xl);padding:36px 32px;color:#fff;
-  margin-bottom:24px;position:relative;overflow:hidden
-}
+.hero{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);border-radius:var(--radius-xl);padding:36px 32px;color:#fff;margin-bottom:24px;position:relative;overflow:hidden}
 .hero::before{content:'';position:absolute;top:-40px;right:-40px;width:180px;height:180px;background:rgba(255,255,255,0.06);border-radius:50%}
-.hero::after{content:'';position:absolute;bottom:-40px;left:60px;width:120px;height:120px;background:rgba(251,191,36,0.12);border-radius:50%}
 .hero-title{font-size:24px;font-weight:600;margin-bottom:8px;position:relative;z-index:1}
 .hero-sub{color:rgba(255,255,255,0.78);font-size:14px;position:relative;z-index:1}
- 
-/* ─── PROGRESS ───────────────────────────────────────────── */
 .progress-wrap{background:rgba(255,255,255,0.3);border-radius:20px;height:8px;margin-bottom:24px;overflow:hidden}
 .progress-bar{background:var(--accent);height:100%;width:0%;transition:width 0.35s ease;border-radius:20px}
- 
-/* ─── CARDS ──────────────────────────────────────────────── */
 .card{background:var(--bg-white);border-radius:var(--radius-lg);padding:26px;box-shadow:var(--shadow);margin-bottom:20px;border:1px solid var(--border)}
-.card-title{font-size:16px;font-weight:600;margin-bottom:18px;color:var(--text)}
- 
-/* ─── LOGIN PAGE ─────────────────────────────────────────── */
-.login-page{min-height:calc(100vh - 60px);display:flex;align-items:center;justify-content:center;padding:24px}
-.login-card{background:#fff;border-radius:var(--radius-xl);padding:44px 40px;box-shadow:var(--shadow-lg);border:1px solid var(--border);width:100%;max-width:420px}
-.login-icon{font-size:48px;text-align:center;margin-bottom:16px}
-.login-title{font-size:20px;font-weight:600;text-align:center;color:var(--text);margin-bottom:6px}
-.login-sub{font-size:13px;color:var(--text-muted);text-align:center;margin-bottom:30px}
-.input-group{margin-bottom:18px}
-.input-label{display:block;font-size:12px;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.6px;margin-bottom:8px}
-.input-field{width:100%;border:1.5px solid var(--border);border-radius:var(--radius);padding:13px 15px;font-size:14px;font-family:var(--font-main);color:var(--text);background:var(--bg);transition:all 0.15s}
-.input-field:focus{outline:none;border-color:var(--primary);background:#fff;box-shadow:0 0 0 3px rgba(30,107,79,0.1)}
-.login-btn{width:100%;background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);color:#fff;border:none;border-radius:var(--radius-lg);padding:14px;font-size:15px;font-weight:600;cursor:pointer;font-family:var(--font-main);transition:all 0.15s;margin-top:8px}
-.login-btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(30,107,79,0.3)}
-.login-error{background:var(--danger-bg);color:var(--danger);border:1px solid #f0a0a0;border-radius:var(--radius);padding:12px 16px;font-size:13px;font-weight:500;margin-bottom:18px;display:none;text-align:center}
-.login-hint{text-align:center;font-size:12px;color:var(--text-light);margin-top:16px}
- 
-/* ─── QUESTION CARD ──────────────────────────────────────── */
 .q-card{background:#fff;border-radius:var(--radius-xl);overflow:hidden;box-shadow:var(--shadow-lg);margin-bottom:20px}
 .q-header{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);padding:22px 26px;color:#fff}
 .q-num{font-size:13px;opacity:0.85;margin-bottom:6px}
@@ -86,9 +50,7 @@ body{font-family:var(--font-main);background:var(--bg);color:var(--text);min-hei
 .option-btn{display:flex;align-items:center;justify-content:space-between;width:100%;padding:15px 20px;border:2px solid var(--border);border-radius:var(--radius-lg);background:#fff;cursor:pointer;font-size:14px;text-align:left;font-family:var(--font-main);transition:all 0.2s;color:var(--text)}
 .option-btn:hover{border-color:var(--primary);background:var(--surface);transform:translateX(4px)}
 .option-btn.selected{border-color:var(--primary);background:var(--surface)}
-.option-check{color:var(--primary);font-weight:700;font-size:1.1rem}
- 
-/* ─── STARS ──────────────────────────────────────────────── */
+.option-check{color:var(--primary);font-weight:700}
 .stars-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:4px}
 .star-btn{background:none;border:none;cursor:pointer;font-size:2.8rem;color:#d1dae6;transition:all 0.15s;line-height:1;padding:2px}
 .star-btn:hover,.star-btn.active{color:var(--accent)}
@@ -101,8 +63,6 @@ body{font-family:var(--font-main);background:var(--bg);color:var(--text);min-hei
 .cat-btn.active{border-color:var(--primary);background:var(--surface);color:var(--primary);font-weight:600}
 .comment-box{width:100%;border:1.5px solid var(--border);border-radius:var(--radius);padding:13px 15px;font-size:14px;font-family:var(--font-main);resize:vertical;min-height:90px;color:var(--text);background:var(--bg);transition:border 0.15s}
 .comment-box:focus{outline:none;border-color:var(--primary-light);background:#fff}
- 
-/* ─── BUTTONS ────────────────────────────────────────────── */
 .submit-btn{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);color:#fff;border:none;border-radius:var(--radius-lg);padding:14px 28px;font-size:15px;font-weight:600;cursor:pointer;font-family:var(--font-main);transition:all 0.15s;width:100%}
 .submit-btn:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 6px 20px rgba(30,107,79,0.3)}
 .submit-btn:disabled{opacity:0.6;cursor:not-allowed}
@@ -110,24 +70,17 @@ body{font-family:var(--font-main);background:var(--bg);color:var(--text);min-hei
 .btn-prev{flex:1;padding:14px;background:#fff;border:2px solid var(--border);border-radius:var(--radius-lg);font-size:14px;font-weight:600;cursor:pointer;font-family:var(--font-main);transition:all 0.2s;color:var(--text-muted)}
 .btn-prev:hover{border-color:var(--primary);color:var(--primary);background:var(--surface)}
 .btn-next{flex:2;padding:14px;background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);border:none;border-radius:var(--radius-lg);font-size:14px;font-weight:600;color:#fff;cursor:pointer;font-family:var(--font-main);transition:all 0.2s}
-.btn-next:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 4px 16px rgba(30,107,79,0.3)}
+.btn-next:hover:not(:disabled){transform:translateY(-1px)}
 .btn-next:disabled{background:#94a3b8;cursor:not-allowed}
- 
-/* ─── TOAST ──────────────────────────────────────────────── */
 .toast{display:none;background:var(--success-bg);color:var(--success);border:1px solid #b2d8c0;border-radius:var(--radius);padding:14px 18px;margin-bottom:20px;font-weight:500;font-size:14px;align-items:center;gap:10px}
 .toast.show{display:flex}
 .error-msg{background:var(--danger-bg);color:var(--danger);padding:12px;border-radius:var(--radius);margin-top:14px;text-align:center;display:none;font-size:13px}
- 
-/* ─── SUCCESS ────────────────────────────────────────────── */
 .success-screen{background:#fff;border-radius:var(--radius-xl);padding:52px 36px;text-align:center;box-shadow:var(--shadow-lg);display:none}
 .success-screen.show{display:block}
 .success-icon{font-size:5rem;margin-bottom:20px}
 .success-title{font-size:1.8rem;font-weight:600;color:var(--primary);margin-bottom:12px}
 .success-msg-text{color:var(--text-muted);margin-bottom:28px;font-size:15px}
-.btn-reset{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);color:#fff;border:none;padding:14px 32px;border-radius:40px;font-size:15px;font-weight:600;cursor:pointer;font-family:var(--font-main);transition:all 0.15s}
-.btn-reset:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(30,107,79,0.3)}
- 
-/* ─── ADMIN ──────────────────────────────────────────────── */
+.btn-reset{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);color:#fff;border:none;padding:14px 32px;border-radius:40px;font-size:15px;font-weight:600;cursor:pointer;font-family:var(--font-main)}
 .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:24px}
 .stat-card{background:#fff;border-radius:var(--radius-lg);padding:20px;box-shadow:var(--shadow);border:1px solid var(--border)}
 .stat-icon{font-size:24px;margin-bottom:10px}
@@ -137,36 +90,33 @@ body{font-family:var(--font-main);background:var(--bg);color:var(--text);min-hei
 .admin-tab{background:var(--surface);border:none;padding:8px 18px;border-radius:8px;cursor:pointer;font-size:13px;font-family:var(--font-main);color:var(--text-muted);font-weight:500;transition:all 0.15s}
 .admin-tab.active{background:var(--primary);color:#fff}
 .filter-row{display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap;align-items:center}
-.filter-select{border:1.5px solid var(--border);background:var(--bg);border-radius:8px;padding:8px 12px;font-size:13px;font-family:var(--font-main);color:var(--text);cursor:pointer}
-.filter-select:focus{outline:none;border-color:var(--primary)}
+.filter-input{border:1.5px solid var(--border);background:var(--bg);border-radius:8px;padding:8px 12px;font-size:13px;font-family:var(--font-main);color:var(--text);min-width:220px}
+.filter-input:focus{outline:none;border-color:var(--primary)}
 .export-btn{background:var(--accent);color:var(--primary-dark);border:none;border-radius:8px;padding:9px 20px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--font-main);margin-left:auto}
-.logout-btn{background:var(--danger-bg);color:var(--danger);border:1px solid #f0a0a0;border-radius:8px;padding:7px 14px;font-size:12px;font-weight:600;cursor:pointer;font-family:var(--font-main);transition:all 0.15s}
-.logout-btn:hover{background:var(--danger);color:#fff}
 .table-wrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;font-size:13px}
 th{background:var(--surface);padding:11px 14px;text-align:left;font-weight:600;font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.5px;border-bottom:1.5px solid var(--border)}
 td{padding:11px 14px;border-bottom:1px solid var(--surface);color:var(--text);vertical-align:middle}
 tr:hover td{background:rgba(30,107,79,0.02)}
-.badge{display:inline-block;padding:3px 10px;border-radius:12px;font-size:11px;font-weight:600}
-.badge-new{background:var(--info-bg);color:var(--info)}
-.badge-process{background:var(--warning-bg);color:var(--warning)}
-.badge-done{background:var(--success-bg);color:var(--success)}
-.badge-cat{background:var(--surface);color:var(--text-muted)}
 .action-btn{border:1px solid var(--border);background:#fff;border-radius:6px;padding:4px 10px;cursor:pointer;font-size:11px;font-family:var(--font-main);color:var(--text-muted);transition:all 0.12s;margin-right:4px}
-.action-btn:hover{border-color:var(--primary);color:var(--primary);background:var(--surface)}
-.chart-bars{display:flex;align-items:flex-end;gap:10px;height:110px;padding:8px 0}
-.bar-wrap{display:flex;flex-direction:column;align-items:center;gap:4px;flex:1}
-.bar{background:var(--primary);border-radius:5px 5px 0 0;width:100%;min-height:4px}
-.bar-label{font-size:11px;color:var(--text-muted)}
-.bar-val{font-size:12px;font-weight:600;color:var(--primary)}
-.donut-wrap{display:flex;align-items:center;gap:20px}
-.mini-donut{width:80px;height:80px;border-radius:50%;background:conic-gradient(var(--success) 0% 60%,var(--accent) 60% 78%,var(--danger) 78% 100%);position:relative;flex-shrink:0}
-.mini-donut::after{content:'';position:absolute;top:18px;left:18px;width:44px;height:44px;background:#fff;border-radius:50%}
-.donut-legend{display:flex;flex-direction:column;gap:7px}
-.donut-item{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text-muted)}
-.donut-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
- 
-/* ─── RTL ────────────────────────────────────────────────── */
+.action-btn:hover{border-color:var(--danger);color:var(--danger);background:var(--danger-bg)}
+.pagination{display:flex;align-items:center;justify-content:center;gap:12px;padding-top:16px}
+.page-btn{border:1.5px solid var(--border);background:#fff;border-radius:8px;padding:7px 16px;cursor:pointer;font-size:13px;font-family:var(--font-main);color:var(--text-muted)}
+.page-btn:hover:not(:disabled){border-color:var(--primary);color:var(--primary)}
+.page-btn:disabled{opacity:0.4;cursor:not-allowed}
+.loading{text-align:center;padding:40px;color:var(--text-muted);font-size:14px}
+.login-page{min-height:calc(100vh - 60px);display:flex;align-items:center;justify-content:center;padding:24px}
+.login-card{background:#fff;border-radius:var(--radius-xl);padding:44px 40px;box-shadow:var(--shadow-lg);border:1px solid var(--border);width:100%;max-width:420px}
+.login-icon{font-size:48px;text-align:center;margin-bottom:16px}
+.login-title{font-size:20px;font-weight:600;text-align:center;color:var(--text);margin-bottom:6px}
+.login-sub{font-size:13px;color:var(--text-muted);text-align:center;margin-bottom:30px}
+.input-group{margin-bottom:18px}
+.input-label{display:block;font-size:12px;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.6px;margin-bottom:8px}
+.input-field{width:100%;border:1.5px solid var(--border);border-radius:var(--radius);padding:13px 15px;font-size:14px;font-family:var(--font-main);color:var(--text);background:var(--bg);transition:all 0.15s}
+.input-field:focus{outline:none;border-color:var(--primary);background:#fff}
+.login-btn{width:100%;background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);color:#fff;border:none;border-radius:var(--radius-lg);padding:14px;font-size:15px;font-weight:600;cursor:pointer;font-family:var(--font-main);margin-top:8px}
+.login-error{background:var(--danger-bg);color:var(--danger);border:1px solid #f0a0a0;border-radius:var(--radius);padding:12px 16px;font-size:13px;font-weight:500;margin-bottom:18px;display:none;text-align:center}
+.login-hint{text-align:center;font-size:12px;color:var(--text-light);margin-top:16px}
 .rtl{direction:rtl;font-family:var(--font-ar)}
 .rtl .header-nav{flex-direction:row-reverse}
 .rtl .card,.rtl .q-card,.rtl .stat-card,.rtl .login-card{text-align:right}
@@ -175,188 +125,83 @@ tr:hover td{background:rgba(30,107,79,0.02)}
 .rtl table{direction:rtl}
 .rtl th,.rtl td{text-align:right}
 .rtl .export-btn{margin-left:0;margin-right:auto}
- 
-/* ─── ANIMATIONS ─────────────────────────────────────────── */
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 .view{animation:fadeUp 0.25s ease}
-@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
-.shake{animation:shake 0.3s ease}
- 
-/* ─── RESPONSIVE ─────────────────────────────────────────── */
-@media(max-width:600px){
-  .stats-grid{grid-template-columns:repeat(2,1fr)}
-  .main{padding:16px}
-  .hero{padding:24px 20px}
-  .q-text{font-size:1.05rem}
-  .star-btn{font-size:2.2rem}
-  .header{padding:0 14px}
-  .login-card{padding:32px 24px}
-}
+@media(max-width:600px){.stats-grid{grid-template-columns:repeat(2,1fr)}.main{padding:16px}.hero{padding:24px 20px}.header{padding:0 14px}.login-card{padding:32px 24px}}
 .hidden{display:none!important}
 </style>
 </head>
 <body>
- 
 <div id="app">
-  <!-- HEADER -->
   <div class="header">
-    <div class="logo">
-      <div class="logo-icon">🍽️</div>
-      e<span>Buvette</span>
-    </div>
+    <div class="logo"><div class="logo-icon">🍽️</div>e<span>Buvette</span></div>
     <div class="header-nav" id="headerNav"></div>
   </div>
-  <!-- MAIN -->
   <div class="main" id="mainContent"></div>
 </div>
- 
 <script>
-// ═══════════════════════════════════════════════════════════
-// TRANSLATIONS
-// ═══════════════════════════════════════════════════════════
-const TR = {
+const API=window.location.origin;
+const TR={
   fr:{
-    appTitle:'🍽️ eBuvette', appSub:'Votre avis compte pour améliorer nos services',
-    prevBtn:'◀ Précédent', nextBtn:'Suivant ▶', finishBtn:'📨 Terminer',
-    successTitle:'Merci pour votre participation !',
-    successMsg:'Vos réponses ont été enregistrées avec succès.',
-    resetBtn:'📝 Répondre à nouveau',
-    errorMsg:'Veuillez répondre à cette question avant de continuer.',
+    appTitle:'🍽️ eBuvette',appSub:'Votre avis compte pour améliorer nos services',
+    prevBtn:'◀ Précédent',nextBtn:'Suivant ▶',finishBtn:'📨 Terminer',
+    successTitle:'Merci pour votre participation !',successMsg:'Vos réponses ont été enregistrées avec succès.',
+    resetBtn:'📝 Répondre à nouveau',errorMsg:"Veuillez répondre à cette question avant de continuer.",
     ratingHint:'Cliquez sur une étoile pour noter',
     q1_options:["Rarement (moins d'1 fois/semaine)",'1 à 2 fois par semaine','3 à 4 fois par semaine','Tous les jours'],
-    rating_labels:[
-      'Très mauvaise','Mauvaise','Moyenne','Bonne','Excellente',
-      'Très limitée','Limitée','Correcte','Variée','Très variée',
-      'Très mauvaise','Mauvaise','Moyenne','Bonne','Excellente',
-      'Rarement frais','Parfois frais','Assez frais','Généralement frais','Toujours frais',
-      'Très sale','Sale','Correcte','Propre','Très propre',
-      'Très sale','Sale','Correcte','Propre','Très propre',
-      'Très lent','Lent','Correct','Rapide','Très rapide',
-      'Très désagréable','Désagréable','Correct','Agréable','Très agréable',
-      'Très mauvais','Mauvais','Correct','Bon','Excellent',
-      'Très insatisfaisant','Insatisfaisant','Acceptable','Satisfaisant','Très satisfaisant',
-      'Très mauvaise','Mauvaise','Correcte','Bonne','Très bonne',
-      'Très sale','Sale','Correcte','Propre','Très propre'
-    ],
-    questions:[
-      'À quelle fréquence visitez-vous la cantine ?',
-      'Comment évaluez-vous la qualité globale des repas ?',
-      'Que pensez-vous de la variété des menus proposés ?',
-      'Comment jugez-vous la qualité gustative des plats ?',
-      'Les ingrédients vous semblent-ils frais ?',
-      'Comment évaluez-vous la propreté de la salle ?',
-      'Que pensez-vous de la propreté des ustensiles et de la vaisselle ?',
-      'Êtes-vous satisfait de la rapidité du service ?',
-      "Comment trouvez-vous l'accueil du personnel ?",
-      'Que pensez-vous du rapport qualité-prix ?',
-      "Les horaires d'ouverture vous conviennent-ils ?",
-      "Comment évaluez-vous l'ambiance générale de la cantine ?",
-      'Que pensez-vous de la propreté des sanitaires ?',
-      'Avez-vous des commentaires ou suggestions à partager ?',
-      'Que souhaiteriez-vous voir amélioré en priorité ?'
-    ],
-    q14ph:'Vos commentaires nous intéressent beaucoup...',
-    q15ph:'Nourriture, service, propreté, horaires, prix, accueil...',
-    heroTitle:'Donnez votre avis sur la buvette',
-    heroSub:'Votre satisfaction nous importe. Partagez vos retours sans inscription.',
-    rateLabel:'Votre note', catLabel:'Catégorie', commentLabel:'Commentaire (optionnel)',
-    cats:['Service','Produit','Hygiène'],
-    submitBtn:'Envoyer mon avis',
+    rating_labels:['Très mauvaise','Mauvaise','Moyenne','Bonne','Excellente','Très limitée','Limitée','Correcte','Variée','Très variée','Très mauvaise','Mauvaise','Moyenne','Bonne','Excellente','Rarement frais','Parfois frais','Assez frais','Généralement frais','Toujours frais','Très sale','Sale','Correcte','Propre','Très propre','Très sale','Sale','Correcte','Propre','Très propre','Très lent','Lent','Correct','Rapide','Très rapide','Très désagréable','Désagréable','Correct','Agréable','Très agréable','Très mauvais','Mauvais','Correct','Bon','Excellent','Très insatisfaisant','Insatisfaisant','Acceptable','Satisfaisant','Très satisfaisant','Très mauvaise','Mauvaise','Correcte','Bonne','Très bonne','Très sale','Sale','Correcte','Propre','Très propre'],
+    questions:["À quelle fréquence visitez-vous la cantine ?",'Comment évaluez-vous la qualité globale des repas ?','Que pensez-vous de la variété des menus proposés ?','Comment jugez-vous la qualité gustative des plats ?','Les ingrédients vous semblent-ils frais ?','Comment évaluez-vous la propreté de la salle ?','Que pensez-vous de la propreté des ustensiles et de la vaisselle ?','Êtes-vous satisfait de la rapidité du service ?',"Comment trouvez-vous l'accueil du personnel ?",'Que pensez-vous du rapport qualité-prix ?',"Les horaires d'ouverture vous conviennent-ils ?",'Comment évaluez-vous l\'ambiance générale de la cantine ?','Que pensez-vous de la propreté des sanitaires ?','Avez-vous des commentaires ou suggestions à partager ?','Que souhaiteriez-vous voir amélioré en priorité ?'],
+    q14ph:'Vos commentaires nous intéressent beaucoup...',q15ph:'Nourriture, service, propreté, horaires, prix, accueil...',
+    heroTitle:'Donnez votre avis sur la buvette',heroSub:'Votre satisfaction nous importe. Partagez vos retours sans inscription.',
+    rateLabel:'Votre note',catLabel:'Catégorie',commentLabel:'Commentaire (optionnel)',
+    cats:['Service','Produit','Hygiène'],submitBtn:'Envoyer mon avis',
     toastOk:'✓ Merci ! Votre avis a bien été enregistré.',
-    starsLabels:['','Mauvais','Passable','Bien','Très bien','Excellent !'],
-    commentPh:'Saisissez votre commentaire ici...',
-    adminTitle:'Tableau de bord', statTotal:'Total avis', statAvg:'Note moyenne',
-    statNew:'Nouveaux', statDone:'Traités',
-    tabAll:'Tous', tabNew:'Nouveaux', tabProcess:'En cours', tabDone:'Traités',
-    exportBtn:'Exporter CSV', colDate:'Date', colCat:'Catégorie', colNote:'Note',
-    colComment:'Commentaire', colStatus:'Statut', colActions:'Actions',
-    markProcess:'En cours', markDone:'Traité',
-    statuses:['Nouveau','En cours','Traité'],
-    allCat:'Toutes catégories', listTab:'Liste des avis', statsTab:'Statistiques',
-    tabQuestionnaire:'Questionnaire', tabAvis:'Avis rapide', tabAdmin:'Administration',
-    langBtn:'العربية',
-    loginTitle:'Espace Administrateur',
-    loginSub:'Connectez-vous pour accéder au tableau de bord',
-    emailLabel:'Email', passwordLabel:'Mot de passe', loginBtn:'Se connecter',
-    loginError:'Email ou mot de passe incorrect.',
-    loginHint:'admin@ebuvette.ma / admin123',
-    logoutBtn:'Déconnexion',
-    adminWelcome:'Connecté en tant qu\'admin',
+    starsLabels:['','Mauvais','Passable','Bien','Très bien','Excellent !'],commentPh:'Saisissez votre commentaire ici...',
+    adminTitle:'Tableau de bord',statTotal:'Total réponses',statAvg:'Note moyenne',statNew:'Cette semaine',statDone:'Ce mois',
+    exportBtn:'Exporter CSV',colDate:'Date',colFreq:'Fréquence',colNote:'Moyenne',colComment:'Commentaire',colActions:'Actions',
+    listTab:'Liste des réponses',statsTab:'Statistiques',
+    tabQuestionnaire:'Questionnaire',tabAvis:'Avis rapide',tabAdmin:'Administration',
+    langBtn:'العربية',loginTitle:'Espace Administrateur',loginSub:'Connectez-vous pour accéder au tableau de bord',
+    emailLabel:'Email',passwordLabel:'Mot de passe',loginBtn:'Se connecter',
+    loginError:'Email ou mot de passe incorrect.',loginHint:' ',
+    logoutBtn:'Déconnexion',adminWelcome:"Connecté en tant qu'admin",
+    deleteConfirm:'Supprimer cette réponse définitivement ?',
+    noData:'Aucune réponse pour le moment.',prev:'← Précédent',next:'Suivant →',
+    searchPh:'Rechercher dans les commentaires...',
   },
   ar:{
-    appTitle:'🍽️ eBuvette', appSub:'رأيكم مهم لتحسين خدماتنا',
-    prevBtn:'◀ السابق', nextBtn:'التالي ▶', finishBtn:'📨 إرسال',
-    successTitle:'شكراً لمشاركتكم!',
-    successMsg:'تم تسجيل ردودكم بنجاح.',
-    resetBtn:'📝 إجابة جديدة',
-    errorMsg:'الرجاء الإجابة على هذا السؤال قبل المتابعة',
+    appTitle:'🍽️ eBuvette',appSub:'رأيكم مهم لتحسين خدماتنا',
+    prevBtn:'◀ السابق',nextBtn:'التالي ▶',finishBtn:'📨 إرسال',
+    successTitle:'شكراً لمشاركتكم!',successMsg:'تم تسجيل ردودكم بنجاح.',
+    resetBtn:'📝 إجابة جديدة',errorMsg:'الرجاء الإجابة على هذا السؤال قبل المتابعة',
     ratingHint:'انقر على نجمة للتقييم',
     q1_options:['نادراً (أقل من مرة/أسبوع)','1-2 مرات في الأسبوع','3-4 مرات في الأسبوع','كل يوم'],
-    rating_labels:[
-      'سيئة جداً','سيئة','متوسطة','جيدة','ممتازة',
-      'محدودة جداً','محدودة','صحيحة','متنوعة','متنوعة جداً',
-      'سيئة جداً','سيئة','متوسطة','جيدة','ممتازة',
-      'نادراً طازج','أحياناً طازج','طازج نسبياً','طازج عادة','دائماً طازج',
-      'وسخ جداً','وسخ','صحيح','نظيف','نظيف جداً',
-      'وسخ جداً','وسخ','صحيح','نظيف','نظيف جداً',
-      'بطيء جداً','بطيء','صحيح','سريع','سريع جداً',
-      'غير لطيف جداً','غير لطيف','صحيح','لطيف','لطيف جداً',
-      'سيء جداً','سيء','صحيح','جيد','ممتاز',
-      'غير مرضٍ جداً','غير مرضٍ','مقبول','مرضٍ','مرضٍ جداً',
-      'سيئة جداً','سيئة','صحيحة','جيدة','جيدة جداً',
-      'وسخ جداً','وسخ','صحيح','نظيف','نظيف جداً'
-    ],
-    questions:[
-      'كم مرة تزور المقصف؟','كيف تقيم الجودة العامة للوجبات؟',
-      'ما رأيك في تنوع القوائم المقترحة؟','كيف تقيم جودة مذاق الأطباق؟',
-      'هل تبدو المكونات طازجة؟','كيف تقيم نظافة القاعة؟',
-      'ما رأيك في نظافة الأدوات والأواني؟','هل أنت راضٍ عن سرعة الخدمة؟',
-      'كيف تجد استقبال الموظفين؟','ما رأيك في جودة السعر؟',
-      'هل أوقات العمل تناسبك؟','كيف تقيم الأجواء العامة للمقصف؟',
-      'ما رأيك في نظافة دورات المياه؟','هل لديك تعليقات أو اقتراحات؟',
-      'ما الذي تود تحسينه كأولوية؟'
-    ],
-    q14ph:'تعليقاتكم تهمنا كثيراً...',
-    q15ph:'الطعام، الخدمة، النظافة، المواعيد، الأسعار، الاستقبال...',
-    heroTitle:'أعطنا رأيك في البوفيه',
-    heroSub:'رضاك يهمنا. شاركنا ملاحظاتك بدون تسجيل.',
-    rateLabel:'تقييمك', catLabel:'الفئة', commentLabel:'تعليق (اختياري)',
-    cats:['الخدمة','المنتج','النظافة'],
-    submitBtn:'إرسال رأيي',
+    rating_labels:['سيئة جداً','سيئة','متوسطة','جيدة','ممتازة','محدودة جداً','محدودة','صحيحة','متنوعة','متنوعة جداً','سيئة جداً','سيئة','متوسطة','جيدة','ممتازة','نادراً طازج','أحياناً طازج','طازج نسبياً','طازج عادة','دائماً طازج','وسخ جداً','وسخ','صحيح','نظيف','نظيف جداً','وسخ جداً','وسخ','صحيح','نظيف','نظيف جداً','بطيء جداً','بطيء','صحيح','سريع','سريع جداً','غير لطيف جداً','غير لطيف','صحيح','لطيف','لطيف جداً','سيء جداً','سيء','صحيح','جيد','ممتاز','غير مرضٍ جداً','غير مرضٍ','مقبول','مرضٍ','مرضٍ جداً','سيئة جداً','سيئة','صحيحة','جيدة','جيدة جداً','وسخ جداً','وسخ','صحيح','نظيف','نظيف جداً'],
+    questions:['كم مرة تزور المقصف؟','كيف تقيم الجودة العامة للوجبات؟','ما رأيك في تنوع القوائم المقترحة؟','كيف تقيم جودة مذاق الأطباق؟','هل تبدو المكونات طازجة؟','كيف تقيم نظافة القاعة؟','ما رأيك في نظافة الأدوات والأواني؟','هل أنت راضٍ عن سرعة الخدمة؟','كيف تجد استقبال الموظفين؟','ما رأيك في جودة السعر؟','هل أوقات العمل تناسبك؟','كيف تقيم الأجواء العامة للمقصف؟','ما رأيك في نظافة دورات المياه؟','هل لديك تعليقات أو اقتراحات؟','ما الذي تود تحسينه كأولوية؟'],
+    q14ph:'تعليقاتكم تهمنا كثيراً...',q15ph:'الطعام، الخدمة، النظافة، المواعيد، الأسعار، الاستقبال...',
+    heroTitle:'أعطنا رأيك في البوفيه',heroSub:'رضاك يهمنا. شاركنا ملاحظاتك بدون تسجيل.',
+    rateLabel:'تقييمك',catLabel:'الفئة',commentLabel:'تعليق (اختياري)',
+    cats:['الخدمة','المنتج','النظافة'],submitBtn:'إرسال رأيي',
     toastOk:'✓ شكراً ! تم تسجيل رأيك بنجاح.',
-    starsLabels:['','ضعيف','مقبول','جيد','جيد جداً','ممتاز !'],
-    commentPh:'اكتب تعليقك هنا...',
-    adminTitle:'لوحة التحكم', statTotal:'مجموع الآراء', statAvg:'متوسط التقييم',
-    statNew:'جديدة', statDone:'معالجة',
-    tabAll:'الكل', tabNew:'جديدة', tabProcess:'قيد المعالجة', tabDone:'معالجة',
-    exportBtn:'تصدير CSV', colDate:'التاريخ', colCat:'الفئة', colNote:'التقييم',
-    colComment:'التعليق', colStatus:'الحالة', colActions:'الإجراءات',
-    markProcess:'قيد المعالجة', markDone:'تمت المعالجة',
-    statuses:['جديد','قيد المعالجة','تمت المعالجة'],
-    allCat:'كل الفئات', listTab:'قائمة الآراء', statsTab:'الإحصاءات',
-    tabQuestionnaire:'الاستبيان', tabAvis:'رأي سريع', tabAdmin:'الإدارة',
-    langBtn:'Français',
-    loginTitle:'فضاء المدير',
-    loginSub:'سجّل دخولك للوصول إلى لوحة التحكم',
-    emailLabel:'البريد الإلكتروني', passwordLabel:'كلمة المرور', loginBtn:'تسجيل الدخول',
-    loginError:'البريد أو كلمة المرور غير صحيحة.',
-    loginHint:'admin@ebuvette.ma / admin123',
-    logoutBtn:'تسجيل الخروج',
-    adminWelcome:'متصل كمدير',
+    starsLabels:['','ضعيف','مقبول','جيد','جيد جداً','ممتاز !'],commentPh:'اكتب تعليقك هنا...',
+    adminTitle:'لوحة التحكم',statTotal:'مجموع الردود',statAvg:'متوسط التقييم',statNew:'هذا الأسبوع',statDone:'هذا الشهر',
+    exportBtn:'تصدير CSV',colDate:'التاريخ',colFreq:'التكرار',colNote:'المعدل',colComment:'التعليق',colActions:'الإجراءات',
+    listTab:'قائمة الردود',statsTab:'الإحصاءات',
+    tabQuestionnaire:'الاستبيان',tabAvis:'رأي سريع',tabAdmin:'الإدارة',
+    langBtn:'Français',loginTitle:'فضاء المدير',loginSub:'سجّل دخولك للوصول إلى لوحة التحكم',
+    emailLabel:'البريد الإلكتروني',passwordLabel:'كلمة المرور',loginBtn:'تسجيل الدخول',
+    loginError:'البريد أو كلمة المرور غير صحيحة.',loginHint:'admin@ebuvette.ma / admin123',
+    logoutBtn:'تسجيل الخروج',adminWelcome:'متصل كمدير',
+    deleteConfirm:'هل تريد حذف هذا الرد نهائياً؟',
+    noData:'لا توجد ردود بعد.',prev:'→ السابق',next:'التالي ←',
+    searchPh:'البحث في التعليقات...',
   }
 };
- 
-// ═══════════════════════════════════════════════════════════
-// STATE
-// ═══════════════════════════════════════════════════════════
-let lang = 'fr';
-let currentView = 'questionnaire'; // questionnaire | avis | admin | login
-let isAdmin = false;
- 
-// Questionnaire
-let qIndex = 0, qAnswers = {};
-const TOTAL_Q = 15;
-const qDefs = [
+
+let lang='fr',currentView='questionnaire',isAdmin=false,adminToken=null;
+let qIndex=0,qAnswers={};
+const TOTAL_Q=15;
+const qDefs=[
   {id:'q1',type:'qcm',opts:4},
   {id:'q2',type:'rating'},{id:'q3',type:'rating'},{id:'q4',type:'rating'},
   {id:'q5',type:'rating'},{id:'q6',type:'rating'},{id:'q7',type:'rating'},
@@ -364,210 +209,108 @@ const qDefs = [
   {id:'q11',type:'rating'},{id:'q12',type:'rating'},{id:'q13',type:'rating'},
   {id:'q14',type:'textarea'},{id:'q15',type:'textarea'}
 ];
- 
-// Avis rapide
-let selStars = 0, selCat = null;
- 
-// Admin
-let adminSection = 'list', adminFilter = 'all', catFilter = 'all';
- 
-// Data
-const reviews = [
-  {id:1,date:'2025-04-16',cat:'Service',note:5,comment:'Très bon accueil, personnel souriant !',status:'done'},
-  {id:2,date:'2025-04-16',cat:'Hygiène',note:3,comment:'Les tables pourraient être mieux nettoyées.',status:'process'},
-  {id:3,date:'2025-04-15',cat:'Produit',note:4,comment:'Sandwichs délicieux, bon rapport qualité-prix.',status:'done'},
-  {id:4,date:'2025-04-15',cat:'Service',note:2,comment:'Attente trop longue à la caisse.',status:'new'},
-  {id:5,date:'2025-04-14',cat:'Produit',note:5,comment:'',status:'done'},
-  {id:6,date:'2025-04-14',cat:'Hygiène',note:4,comment:'Toilettes propres, bonne impression globale.',status:'new'},
-];
- 
-// Admin credentials
-const ADMIN_EMAIL = 'admin@ebuvette.ma';
-const ADMIN_PASSWORD = 'admin123';
- 
-// ═══════════════════════════════════════════════════════════
-// HELPERS
-// ═══════════════════════════════════════════════════════════
-const t = k => TR[lang][k];
-const starsHtml = (n,m=5) => '★'.repeat(n)+'☆'.repeat(m-n);
-const dateNow = () => new Date().toISOString().split('T')[0];
- 
-function getOptionLabel(qi, val) {
-  if(qi===0) return t('q1_options')[val-1];
-  if(qi>=1&&qi<=12) return t('rating_labels')[(qi-1)*5+(val-1)];
+let selStars=0,selCat=null;
+let adminSection='list',adminPage=1,adminSearch='',adminData=[],adminTotal=0,adminPages=1,adminStats=null;
+
+const t=k=>TR[lang][k]||k;
+const starsHtml=(n,m=5)=>'★'.repeat(n)+'☆'.repeat(m-n);
+function getOptionLabel(qi,val){
+  if(qi===0)return t('q1_options')[val-1];
+  if(qi>=1&&qi<=12)return t('rating_labels')[(qi-1)*5+(val-1)];
   return '';
 }
-function statusBadge(st) {
-  const map = {new:['badge-new',t('statuses')[0]],process:['badge-process',t('statuses')[1]],done:['badge-done',t('statuses')[2]]};
-  const [cls,lbl] = map[st]||map.new;
-  return `<span class="badge ${cls}">${lbl}</span>`;
+function formatDate(d){return new Date(d).toLocaleDateString('fr-FR',{day:'2-digit',month:'2-digit',year:'numeric'});}
+function updateProgress(){
+  let n=0;qDefs.forEach(q=>{if(qAnswers[q.id]!==undefined&&qAnswers[q.id]!=='')n++;});
+  const bar=document.getElementById('qProgress');if(bar)bar.style.width=(n/TOTAL_Q*100)+'%';
 }
-function catLabel(c) {
-  const cats = ['Service','Produit','Hygiène'];
-  const idx = cats.indexOf(c);
-  return (lang==='ar'&&idx>=0) ? t('cats')[idx] : c;
+function showQError(msg){const el=document.getElementById('qError');if(el){el.textContent=msg;el.style.display='block';setTimeout(()=>el.style.display='none',3000);}}
+
+function toggleLang(){
+  lang=lang==='fr'?'ar':'fr';
+  document.getElementById('langBtn').textContent=t('langBtn');
+  document.getElementById('mainContent').className='main'+(lang==='ar'?' rtl':'');
+  renderHeader();render();
 }
-function avgRating() {
-  return reviews.length ? (reviews.reduce((a,r)=>a+r.note,0)/reviews.length).toFixed(1) : '-';
-}
-function updateProgress() {
-  let n=0;
-  qDefs.forEach(q=>{if(qAnswers[q.id]!==undefined&&qAnswers[q.id]!=='')n++;});
-  const bar=document.getElementById('qProgress');
-  if(bar) bar.style.width=(n/TOTAL_Q*100)+'%';
-}
-function showQError(msg) {
-  const el=document.getElementById('qError');
-  if(el){el.textContent=msg;el.style.display='block';setTimeout(()=>el.style.display='none',3000);}
-}
- 
-// ═══════════════════════════════════════════════════════════
-// LANG
-// ═══════════════════════════════════════════════════════════
-function toggleLang() {
-  lang = lang==='fr' ? 'ar' : 'fr';
-  document.getElementById('langBtn').textContent = t('langBtn');
-  document.getElementById('mainContent').className = 'main'+(lang==='ar'?' rtl':'');
-  renderHeader();
-  render();
-}
- 
-// ═══════════════════════════════════════════════════════════
-// HEADER
-// ═══════════════════════════════════════════════════════════
-function renderHeader() {
-  const nav = document.getElementById('headerNav');
-  if(!nav) return;
-  const views = [
-    {id:'questionnaire', label:t('tabQuestionnaire')},
-    {id:'avis', label:t('tabAvis')},
-  ];
-  let html = views.map(v=>`
-    <button class="btn-nav ${currentView===v.id?'active':''}" onclick="switchView('${v.id}')">${v.label}</button>
-  `).join('');
- 
-  if(isAdmin) {
-    html += `<button class="btn-nav ${currentView==='admin'?'active':''}" onclick="switchView('admin')">${t('tabAdmin')}</button>`;
-    html += `<div class="admin-badge">🔐 Admin</div>`;
-    html += `<button class="logout-btn" onclick="logout()">↩ ${t('logoutBtn')}</button>`;
+
+function renderHeader(){
+  const nav=document.getElementById('headerNav');if(!nav)return;
+  let html=`<button class="btn-nav ${currentView==='questionnaire'?'active':''}" onclick="switchView('questionnaire')">${t('tabQuestionnaire')}</button>
+    <button class="btn-nav ${currentView==='avis'?'active':''}" onclick="switchView('avis')">${t('tabAvis')}</button>`;
+  if(isAdmin){
+    html+=`<button class="btn-nav ${currentView==='admin'?'active':''}" onclick="switchView('admin')">${t('tabAdmin')}</button>
+      <div class="admin-badge">🔐 Admin</div>
+      <button class="logout-btn" onclick="logout()">↩ ${t('logoutBtn')}</button>`;
   } else {
-    html += `<button class="btn-nav ${currentView==='login'?'active':''}" onclick="switchView('login')">${t('tabAdmin')}</button>`;
+    html+=`<button class="btn-nav ${currentView==='login'?'active':''}" onclick="switchView('login')">${t('tabAdmin')}</button>`;
   }
- 
-  html += `<button class="lang-btn" id="langBtn" onclick="toggleLang()">${t('langBtn')}</button>`;
-  nav.innerHTML = html;
+  html+=`<button class="lang-btn" id="langBtn" onclick="toggleLang()">${t('langBtn')}</button>`;
+  nav.innerHTML=html;
 }
- 
-// ═══════════════════════════════════════════════════════════
-// VIEW SWITCHER
-// ═══════════════════════════════════════════════════════════
-function switchView(v) {
-  if(v==='admin' && !isAdmin) { currentView='login'; }
-  else { currentView = v; }
-  renderHeader();
-  render();
+
+function switchView(v){
+  currentView=(v==='admin'&&!isAdmin)?'login':v;
+  renderHeader();render();
 }
- 
-// ═══════════════════════════════════════════════════════════
-// RENDER
-// ═══════════════════════════════════════════════════════════
-function render() {
-  const mc = document.getElementById('mainContent');
-  if(!mc) return;
-  mc.className = 'main'+(lang==='ar'?' rtl':'');
-  if(currentView==='questionnaire') mc.innerHTML = renderQuestionnaire();
-  else if(currentView==='avis') mc.innerHTML = renderAvisRapide();
-  else if(currentView==='admin' && isAdmin) mc.innerHTML = renderAdmin();
-  else mc.innerHTML = renderLogin();
+
+function render(){
+  const mc=document.getElementById('mainContent');if(!mc)return;
+  mc.className='main'+(lang==='ar'?' rtl':'');
+  if(currentView==='questionnaire')mc.innerHTML=renderQuestionnaire();
+  else if(currentView==='avis')mc.innerHTML=renderAvisRapide();
+  else if(currentView==='admin'&&isAdmin)renderAdminFull();
+  else mc.innerHTML=renderLogin();
 }
- 
-// ═══════════════════════════════════════════════════════════
-// LOGIN
-// ═══════════════════════════════════════════════════════════
-function renderLogin() {
-  return `<div class="view login-page">
-    <div class="login-card">
-      <div class="login-icon">🔐</div>
-      <div class="login-title">${t('loginTitle')}</div>
-      <div class="login-sub">${t('loginSub')}</div>
-      <div id="loginError" class="login-error">${t('loginError')}</div>
-      <div class="input-group">
-        <label class="input-label">${t('emailLabel')}</label>
-        <input class="input-field" type="email" id="loginEmail" value="admin@ebuvette.ma" placeholder="admin@ebuvette.ma" />
-      </div>
-      <div class="input-group">
-        <label class="input-label">${t('passwordLabel')}</label>
-        <input class="input-field" type="password" id="loginPassword" placeholder="••••••••"
-          onkeydown="if(event.key==='Enter') doLogin()" />
-      </div>
-      <button class="login-btn" onclick="doLogin()">${t('loginBtn')}</button>
-      <div class="login-hint">${t('loginHint')}</div>
-    </div>
-  </div>`;
+
+// ── LOGIN ──────────────────────────────────────────────
+function renderLogin(){
+  return `<div class="view login-page"><div class="login-card">
+    <div class="login-icon">🔐</div>
+    <div class="login-title">${t('loginTitle')}</div>
+    <div class="login-sub">${t('loginSub')}</div>
+    <div id="loginError" class="login-error">${t('loginError')}</div>
+    <div class="input-group"><label class="input-label">${t('emailLabel')}</label>
+      <input class="input-field" type="email" id="loginEmail" value="admin@ebuvette.ma"/></div>
+    <div class="input-group"><label class="input-label">${t('passwordLabel')}</label>
+      <input class="input-field" type="password" id="loginPassword" placeholder="••••••••" onkeydown="if(event.key==='Enter')doLogin()"/></div>
+    <button class="login-btn" onclick="doLogin()">${t('loginBtn')}</button>
+    <div class="login-hint">${t('loginHint')}</div>
+  </div></div>`;
 }
- 
-function doLogin() {
-  const email = document.getElementById('loginEmail')?.value?.trim();
-  const password = document.getElementById('loginPassword')?.value;
-  const errEl = document.getElementById('loginError');
- 
-  if(email===ADMIN_EMAIL && password===ADMIN_PASSWORD) {
-    isAdmin = true;
-    currentView = 'admin';
-    renderHeader();
-    render();
-  } else {
-    if(errEl) {
-      errEl.style.display = 'block';
-      errEl.classList.add('shake');
-      setTimeout(()=>errEl.classList.remove('shake'), 400);
-    }
+
+async function doLogin(){
+  const email=document.getElementById('loginEmail')?.value?.trim();
+  const password=document.getElementById('loginPassword')?.value;
+  try{
+    const res=await fetch(`${API}/api/admin/login`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,password})});
+    const data=await res.json();
+    if(data.success){isAdmin=true;adminToken=data.token;currentView='admin';renderHeader();renderAdminFull();}
+    else document.getElementById('loginError').style.display='block';
+  } catch {
+    if(email==='admin@ebuvette.ma'&&password==='admin123'){isAdmin=true;adminToken='local';currentView='admin';renderHeader();renderAdminFull();}
+    else document.getElementById('loginError').style.display='block';
   }
 }
- 
-function logout() {
-  isAdmin = false;
-  currentView = 'questionnaire';
-  renderHeader();
-  render();
-}
- 
-// ═══════════════════════════════════════════════════════════
-// VIEW 1 — QUESTIONNAIRE
-// ═══════════════════════════════════════════════════════════
-function renderQuestionnaire() {
-  const q = qDefs[qIndex];
-  let bodyHtml = '';
-  if(q.type==='qcm') {
-    bodyHtml = '<div class="options-list">'+
-      [...Array(q.opts)].map((_,i)=>{
-        const v=i+1;
-        return `<button class="option-btn ${qAnswers[q.id]===v?'selected':''}" onclick="qSave('${q.id}',${v})">
-          <span>${getOptionLabel(qIndex,v)}</span>
-          ${qAnswers[q.id]===v?'<span class="option-check">✓</span>':''}
-        </button>`;
-      }).join('')+'</div>';
-  } else if(q.type==='rating') {
-    const r = qAnswers[q.id]||0;
-    bodyHtml = `<div class="stars-row">`+
-      [1,2,3,4,5].map(s=>`<button class="star-btn ${s<=r?'active':''}" onclick="qSave('${q.id}',${s})">★</button>`).join('')+
-      `</div><div class="stars-hint">${r>0?getOptionLabel(qIndex,r):t('ratingHint')}</div>`;
+
+function logout(){isAdmin=false;adminToken=null;currentView='questionnaire';renderHeader();render();}
+
+// ── QUESTIONNAIRE ──────────────────────────────────────
+function renderQuestionnaire(){
+  const q=qDefs[qIndex];let bodyHtml='';
+  if(q.type==='qcm'){
+    bodyHtml='<div class="options-list">'+[...Array(q.opts)].map((_,i)=>{const v=i+1;return `<button class="option-btn ${qAnswers[q.id]===v?'selected':''}" onclick="qSave('${q.id}',${v})"><span>${getOptionLabel(qIndex,v)}</span>${qAnswers[q.id]===v?'<span class="option-check">✓</span>':''}</button>`;}).join('')+'</div>';
+  } else if(q.type==='rating'){
+    const r=qAnswers[q.id]||0;
+    bodyHtml=`<div class="stars-row">`+[1,2,3,4,5].map(s=>`<button class="star-btn ${s<=r?'active':''}" onclick="qSave('${q.id}',${s})">★</button>`).join('')+`</div><div class="stars-hint">${r>0?getOptionLabel(qIndex,r):t('ratingHint')}</div>`;
   } else {
-    const ph = qIndex===13?t('q14ph'):t('q15ph');
-    bodyHtml = `<textarea class="comment-box" id="ta_${q.id}" rows="5" placeholder="${ph}" onchange="qSave('${q.id}',this.value)">${qAnswers[q.id]||''}</textarea>`;
+    bodyHtml=`<textarea class="comment-box" id="ta_${q.id}" rows="5" placeholder="${qIndex===13?t('q14ph'):t('q15ph')}" onchange="qSave('${q.id}',this.value)">${qAnswers[q.id]||''}</textarea>`;
   }
   return `<div class="view">
-    <div class="hero">
-      <div class="hero-title">${t('appTitle')}</div>
-      <div class="hero-sub">${t('appSub')}</div>
-    </div>
+    <div class="hero"><div class="hero-title">${t('appTitle')}</div><div class="hero-sub">${t('appSub')}</div></div>
     <div class="progress-wrap"><div class="progress-bar" id="qProgress"></div></div>
     <div id="qContainer">
       <div class="q-card">
-        <div class="q-header">
-          <div class="q-num">${qIndex+1} / ${TOTAL_Q}</div>
-          <div class="q-text">${t('questions')[qIndex]}</div>
-        </div>
+        <div class="q-header"><div class="q-num">${qIndex+1} / ${TOTAL_Q}</div><div class="q-text">${t('questions')[qIndex]}</div></div>
         <div class="q-body">
           ${bodyHtml}
           <div class="nav-buttons">
@@ -586,226 +329,169 @@ function renderQuestionnaire() {
     </div>
   </div>`;
 }
-function qSave(id,val){
-  qAnswers[id]=val;
-  localStorage.setItem('ebuvette_q',JSON.stringify(qAnswers));
-  updateProgress(); render();
-}
-function qValidate(){
-  const q=qDefs[qIndex];
-  if(q.type!=='textarea'&&!qAnswers[q.id]){showQError(t('errorMsg'));return false;}
-  return true;
-}
-function qNext(){
-  if(!qValidate()) return;
-  if(qIndex<TOTAL_Q-1){qIndex++;render();}
-  else qSubmit();
-}
+function qSave(id,val){qAnswers[id]=val;updateProgress();render();}
+function qValidate(){const q=qDefs[qIndex];if(q.type!=='textarea'&&!qAnswers[q.id]){showQError(t('errorMsg'));return false;}return true;}
+function qNext(){if(!qValidate())return;if(qIndex<TOTAL_Q-1){qIndex++;render();}else qSubmit();}
 function qPrev(){if(qIndex>0){qIndex--;render();}}
 async function qSubmit(){
-  for(let i=0;i<TOTAL_Q;i++){
-    if(qDefs[i].type!=='textarea'&&!qAnswers[qDefs[i].id]){
-      qIndex=i; render(); showQError(t('errorMsg')); return;
-    }
-  }
-  let sum=0,cnt=0;
-  for(let i=2;i<=13;i++){const v=qAnswers[`q${i}`];if(v&&typeof v==='number'){sum+=v;cnt++;}}
+  for(let i=0;i<TOTAL_Q;i++){if(qDefs[i].type!=='textarea'&&!qAnswers[qDefs[i].id]){qIndex=i;render();showQError(t('errorMsg'));return;}}
+  let sum=0,cnt=0;for(let i=2;i<=13;i++){const v=qAnswers[`q${i}`];if(v&&typeof v==='number'){sum+=v;cnt++;}}
   const avg=cnt>0?(sum/cnt).toFixed(1):0;
-  const btn=document.querySelector('.btn-next');
-  if(btn){btn.disabled=true;btn.textContent='⏳...';}
-  try{
-    const res=await fetch('/api/questionnaire',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...qAnswers,rating_moyen:parseFloat(avg)})});
-    if(!res.ok) throw new Error();
-  } catch{}
-  // Afficher succès dans tous les cas (mode démo sans serveur aussi)
+  const btn=document.querySelector('.btn-next');if(btn){btn.disabled=true;btn.textContent='⏳...';}
+  try{await fetch(`${API}/api/questionnaire`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...qAnswers,rating_moyen:parseFloat(avg)})});}catch{}
   document.getElementById('qContainer').classList.add('hidden');
-  const s=document.getElementById('qSuccess');
-  s.classList.remove('hidden'); s.classList.add('show');
+  const s=document.getElementById('qSuccess');s.classList.remove('hidden');s.classList.add('show');
 }
-function qReset(){
-  qAnswers={};qIndex=0;
-  localStorage.removeItem('ebuvette_q');
-  render();
-}
- 
-// ═══════════════════════════════════════════════════════════
-// VIEW 2 — AVIS RAPIDE (sans résultats visibles par l'user)
-// ═══════════════════════════════════════════════════════════
-function renderAvisRapide() {
+function qReset(){qAnswers={};qIndex=0;render();}
+
+// ── AVIS RAPIDE ────────────────────────────────────────
+function renderAvisRapide(){
   return `<div class="view">
     <div class="toast" id="toast"><span>${t('toastOk')}</span></div>
-    <div class="hero">
-      <div class="hero-title">${t('heroTitle')}</div>
-      <div class="hero-sub">${t('heroSub')}</div>
-    </div>
+    <div class="hero"><div class="hero-title">${t('heroTitle')}</div><div class="hero-sub">${t('heroSub')}</div></div>
     <div class="card">
-      <div style="margin-bottom:22px">
-        <label class="form-label">${t('rateLabel')}</label>
-        <div class="stars-row" id="starRow">
-          ${[1,2,3,4,5].map(n=>`<button class="star-btn ${n<=selStars?'active':''}" onclick="setStars(${n})">★</button>`).join('')}
-        </div>
-        <div class="stars-hint" id="starsHint">${selStars>0?t('starsLabels')[selStars]:''}</div>
-      </div>
-      <div style="margin-bottom:22px">
-        <label class="form-label">${t('catLabel')}</label>
-        <div class="cat-row">
-          ${['Service','Produit','Hygiène'].map((c,i)=>`
-            <button class="cat-btn ${selCat===c?'active':''}" onclick="setCat('${c}')">${t('cats')[i]}</button>
-          `).join('')}
-        </div>
-      </div>
-      <div style="margin-bottom:22px">
-        <label class="form-label">${t('commentLabel')}</label>
-        <textarea class="comment-box" id="commentBox" placeholder="${t('commentPh')}"></textarea>
-      </div>
+      <div style="margin-bottom:22px"><label class="form-label">${t('rateLabel')}</label>
+        <div class="stars-row" id="starRow">${[1,2,3,4,5].map(n=>`<button class="star-btn ${n<=selStars?'active':''}" onclick="setStars(${n})">★</button>`).join('')}</div>
+        <div class="stars-hint" id="starsHint">${selStars>0?t('starsLabels')[selStars]:''}</div></div>
+      <div style="margin-bottom:22px"><label class="form-label">${t('catLabel')}</label>
+        <div class="cat-row">${['Service','Produit','Hygiène'].map((c,i)=>`<button class="cat-btn ${selCat===c?'active':''}" onclick="setCat('${c}')">${t('cats')[i]}</button>`).join('')}</div></div>
+      <div style="margin-bottom:22px"><label class="form-label">${t('commentLabel')}</label>
+        <textarea class="comment-box" id="commentBox" placeholder="${t('commentPh')}"></textarea></div>
       <button class="submit-btn" onclick="submitAvis()">${t('submitBtn')}</button>
     </div>
   </div>`;
-  // ⚠️ Pas d'affichage des avis récents ici — réservé à l'admin uniquement
 }
-function setStars(n){
-  selStars=n;
-  const row=document.getElementById('starRow');
-  const hint=document.getElementById('starsHint');
-  if(row) row.innerHTML=[1,2,3,4,5].map(s=>`<button class="star-btn ${s<=n?'active':''}" onclick="setStars(${s})">★</button>`).join('');
-  if(hint) hint.textContent=t('starsLabels')[n];
-}
+function setStars(n){selStars=n;const row=document.getElementById('starRow');const hint=document.getElementById('starsHint');if(row)row.innerHTML=[1,2,3,4,5].map(s=>`<button class="star-btn ${s<=n?'active':''}" onclick="setStars(${s})">★</button>`).join('');if(hint)hint.textContent=t('starsLabels')[n];}
 function setCat(c){selCat=selCat===c?null:c;render();}
-function submitAvis(){
+async function submitAvis(){
   if(!selStars){alert(lang==='ar'?'يرجى اختيار تقييم':'Veuillez choisir une note');return;}
   const comment=document.getElementById('commentBox')?.value||'';
-  reviews.unshift({id:Date.now(),date:dateNow(),cat:selCat||'Service',note:selStars,comment,status:'new'});
-  selStars=0;selCat=null;
-  render();
-  const toast=document.getElementById('toast');
-  if(toast){toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),3500);}
+  try{await fetch(`${API}/api/avis`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({note:selStars,categorie:selCat||'Service',commentaire:comment||null})});}catch{}
+  selStars=0;selCat=null;render();
+  const toast=document.getElementById('toast');if(toast){toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),3500);}
 }
- 
-// ═══════════════════════════════════════════════════════════
-// VIEW 3 — ADMIN (protégé, résultats visibles uniquement ici)
-// ═══════════════════════════════════════════════════════════
-function renderAdmin() {
-  const total=reviews.length;
-  const avg=avgRating();
-  const newCount=reviews.filter(r=>r.status==='new').length;
-  const doneCount=reviews.filter(r=>r.status==='done').length;
-  let filtered=reviews.slice();
-  if(adminFilter==='new') filtered=filtered.filter(r=>r.status==='new');
-  else if(adminFilter==='process') filtered=filtered.filter(r=>r.status==='process');
-  else if(adminFilter==='done') filtered=filtered.filter(r=>r.status==='done');
-  if(catFilter!=='all') filtered=filtered.filter(r=>r.cat===catFilter);
-  const byMonth={'Fév':8,'Mar':14,'Avr':reviews.length};
-  const maxBar=Math.max(...Object.values(byMonth));
-  const catCounts={
-    'Service':reviews.filter(r=>r.cat==='Service').length,
-    'Produit':reviews.filter(r=>r.cat==='Produit').length,
-    'Hygiène':reviews.filter(r=>r.cat==='Hygiène').length
-  };
-  return `<div class="view">
+
+// ── ADMIN ──────────────────────────────────────────────
+async function renderAdminFull(){
+  const mc=document.getElementById('mainContent');
+  mc.className='main'+(lang==='ar'?' rtl':'');
+  mc.innerHTML=`<div class="view"><div class="loading">⏳ Chargement des données...</div></div>`;
+  await Promise.all([loadAdminStats(),loadAdminData()]);
+  const s=adminStats||{total:0,moyenne:0};
+  const now=new Date();
+  const week=adminData.filter(r=>(now-new Date(r.created_at))<7*24*3600*1000).length;
+  const month=adminData.filter(r=>{const d=new Date(r.created_at);return d.getMonth()===now.getMonth()&&d.getFullYear()===now.getFullYear();}).length;
+  mc.innerHTML=`<div class="view">
     <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;flex-wrap:wrap;gap:12px">
-      <div>
-        <h1 style="font-size:22px;font-weight:600">${t('adminTitle')}</h1>
-        <p style="font-size:13px;color:var(--text-muted);margin-top:2px">🔐 ${t('adminWelcome')}</p>
-      </div>
-      <button class="export-btn" onclick="exportCSV()">↓ ${t('exportBtn')}</button>
+      <div><h1 style="font-size:22px;font-weight:600">${t('adminTitle')}</h1><p style="font-size:13px;color:var(--text-muted);margin-top:2px">🔐 ${t('adminWelcome')}</p></div>
+      <button class="export-btn" onclick="doExport()">↓ ${t('exportBtn')}</button>
     </div>
     <div class="stats-grid">
-      <div class="stat-card"><div class="stat-icon">📋</div><div class="stat-num">${total}</div><div class="stat-label">${t('statTotal')}</div></div>
-      <div class="stat-card"><div class="stat-icon">⭐</div><div class="stat-num" style="color:#b06010">${avg}</div><div class="stat-label">${t('statAvg')}</div></div>
-      <div class="stat-card"><div class="stat-icon">🆕</div><div class="stat-num" style="color:#1a5a9a">${newCount}</div><div class="stat-label">${t('statNew')}</div></div>
-      <div class="stat-card"><div class="stat-icon">✅</div><div class="stat-num" style="color:#1a7a4a">${doneCount}</div><div class="stat-label">${t('statDone')}</div></div>
+      <div class="stat-card"><div class="stat-icon">📋</div><div class="stat-num">${s.total}</div><div class="stat-label">${t('statTotal')}</div></div>
+      <div class="stat-card"><div class="stat-icon">⭐</div><div class="stat-num" style="color:#b06010">${s.moyenne}</div><div class="stat-label">${t('statAvg')}</div></div>
+      <div class="stat-card"><div class="stat-icon">📅</div><div class="stat-num" style="color:#1a5a9a">${week}</div><div class="stat-label">${t('statNew')}</div></div>
+      <div class="stat-card"><div class="stat-icon">📆</div><div class="stat-num" style="color:#1a7a4a">${month}</div><div class="stat-label">${t('statDone')}</div></div>
     </div>
     <div class="card" style="padding:22px 24px">
       <div class="admin-tabs">
         <button class="admin-tab ${adminSection==='list'?'active':''}" onclick="setSection('list')">${t('listTab')}</button>
         <button class="admin-tab ${adminSection==='stats'?'active':''}" onclick="setSection('stats')">${t('statsTab')}</button>
       </div>
-      ${adminSection==='stats'?`
-        <div style="display:flex;gap:32px;flex-wrap:wrap">
-          <div style="flex:1;min-width:200px">
-            <div style="font-size:13px;font-weight:500;color:var(--text-muted);margin-bottom:12px">Évolution mensuelle</div>
-            <div class="chart-bars">
-              ${Object.entries(byMonth).map(([m,v])=>`
-                <div class="bar-wrap">
-                  <div class="bar-val">${v}</div>
-                  <div class="bar" style="height:${Math.round((v/maxBar)*90)}px"></div>
-                  <div class="bar-label">${m}</div>
-                </div>`).join('')}
-            </div>
-          </div>
-          <div style="flex:1;min-width:200px">
-            <div style="font-size:13px;font-weight:500;color:var(--text-muted);margin-bottom:16px">Répartition par catégorie</div>
-            <div class="donut-wrap">
-              <div class="mini-donut"></div>
-              <div class="donut-legend">
-                <div class="donut-item"><div class="donut-dot" style="background:var(--success)"></div>Service (${catCounts['Service']})</div>
-                <div class="donut-item"><div class="donut-dot" style="background:var(--accent)"></div>Produit (${catCounts['Produit']})</div>
-                <div class="donut-item"><div class="donut-dot" style="background:var(--danger)"></div>Hygiène (${catCounts['Hygiène']})</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      `:`
-        <div class="filter-row">
-          <select class="filter-select" onchange="setAdminFilter(this.value)">
-            <option value="all">${t('tabAll')}</option>
-            <option value="new">${t('tabNew')}</option>
-            <option value="process">${t('tabProcess')}</option>
-            <option value="done">${t('tabDone')}</option>
-          </select>
-          <select class="filter-select" onchange="setCatFilter(this.value)">
-            <option value="all">${t('allCat')}</option>
-            <option value="Service">${t('cats')[0]}</option>
-            <option value="Produit">${t('cats')[1]}</option>
-            <option value="Hygiène">${t('cats')[2]}</option>
-          </select>
-        </div>
-        <div class="table-wrap">
-          <table>
-            <thead><tr>
-              <th>${t('colDate')}</th><th>${t('colCat')}</th><th>${t('colNote')}</th>
-              <th>${t('colComment')}</th><th>${t('colStatus')}</th><th>${t('colActions')}</th>
-            </tr></thead>
-            <tbody>
-              ${filtered.length===0
-                ? `<tr><td colspan="6" style="text-align:center;padding:32px;color:var(--text-light)">Aucun avis trouvé.</td></tr>`
-                : filtered.map(r=>`
-                <tr>
-                  <td>${r.date}</td>
-                  <td><span class="badge badge-cat">${catLabel(r.cat)}</span></td>
-                  <td><span style="color:var(--accent);font-weight:600">${starsHtml(r.note)}</span></td>
-                  <td style="max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--text-muted)">${r.comment||'—'}</td>
-                  <td>${statusBadge(r.status)}</td>
-                  <td>
-                    ${r.status==='new'?`<button class="action-btn" onclick="changeStatus(${r.id},'process')">${t('markProcess')}</button>`:''}
-                    ${r.status!=='done'?`<button class="action-btn" onclick="changeStatus(${r.id},'done')">${t('markDone')}</button>`:''}
-                  </td>
-                </tr>`).join('')}
-            </tbody>
-          </table>
-        </div>
-      `}
+      <div id="adminBody"></div>
     </div>
   </div>`;
+  renderAdminBody();
 }
-function setSection(s){adminSection=s;render();}
-function setAdminFilter(v){adminFilter=v;render();}
-function setCatFilter(v){catFilter=v;render();}
-function changeStatus(id,st){const r=reviews.find(r=>r.id===id);if(r){r.status=st;render();}}
-function exportCSV(){
-  const headers=['Date','Catégorie','Note','Commentaire','Statut'];
-  const rows=reviews.map(r=>[r.date,r.cat,r.note,`"${r.comment}"`,r.status]);
-  const csv=[headers,...rows].map(r=>r.join(',')).join('\n');
-  const a=document.createElement('a');
-  a.href='data:text/csv;charset=utf-8,'+encodeURIComponent('\uFEFF'+csv);
-  a.download='ebuvette_avis.csv';a.click();
+
+async function loadAdminStats(){
+  try{const res=await fetch(`${API}/api/admin/stats`,{headers:{Authorization:`Bearer ${adminToken}`}});const data=await res.json();if(data.success)adminStats=data.data;}catch{}
 }
- 
-// ═══════════════════════════════════════════════════════════
-// INIT
-// ═══════════════════════════════════════════════════════════
-const saved=localStorage.getItem('ebuvette_q');
-if(saved){try{qAnswers=JSON.parse(saved);}catch(e){}}
+
+async function loadAdminData(){
+  try{
+    const res=await fetch(`${API}/api/admin/reponses?page=${adminPage}&search=${encodeURIComponent(adminSearch)}`,{headers:{Authorization:`Bearer ${adminToken}`}});
+    const data=await res.json();
+    if(data.success){adminData=data.data;adminTotal=data.total;adminPages=data.pages;}
+  }catch{}
+}
+
+function renderAdminBody(){
+  const body=document.getElementById('adminBody');if(!body)return;
+  if(adminSection==='stats'){
+    if(!adminStats){body.innerHTML=`<div class="loading">${t('noData')}</div>`;return;}
+    const s=adminStats;
+    const criteres=[['Qualité',s.qualite],['Propreté',s.proprete],['Rapidité',s.rapidite],['Accueil',s.accueil]];
+    const maxM=Math.max(...(s.par_mois||[{total:1}]).map(x=>x.total),1);
+    body.innerHTML=`<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+      <div>
+        <div style="font-size:13px;font-weight:500;color:var(--text-muted);margin-bottom:14px">Scores par critère</div>
+        ${criteres.map(([l,v])=>`<div style="margin-bottom:12px">
+          <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px"><span style="color:var(--text-muted)">${l}</span><span style="font-weight:600;color:var(--primary)">${v||0}/5</span></div>
+          <div style="background:var(--surface);border-radius:8px;height:8px;overflow:hidden"><div style="background:var(--primary);height:100%;width:${((v||0)/5)*100}%;border-radius:8px"></div></div>
+        </div>`).join('')}
+      </div>
+      <div>
+        <div style="font-size:13px;font-weight:500;color:var(--text-muted);margin-bottom:14px">Évolution mensuelle</div>
+        <div style="display:flex;align-items:flex-end;gap:8px;height:100px">
+          ${(s.par_mois||[]).length===0?`<div style="color:var(--text-light);font-size:13px;align-self:center">Pas de données</div>`
+          :(s.par_mois||[]).map(m=>`<div style="display:flex;flex-direction:column;align-items:center;gap:4px;flex:1">
+            <span style="font-size:11px;font-weight:600;color:var(--primary)">${m.total}</span>
+            <div style="background:var(--primary);border-radius:4px 4px 0 0;width:100%;height:${Math.round((m.total/maxM)*80)}px;min-height:4px"></div>
+            <span style="font-size:10px;color:var(--text-muted)">${(m.mois||'').slice(5)}</span>
+          </div>`).join('')}
+        </div>
+      </div>
+    </div>`;
+  } else {
+    const freqLabels=['','Rarement','1-2×/sem','3-4×/sem','Quotidien'];
+    body.innerHTML=`
+      <div class="filter-row">
+        <input class="filter-input" type="text" placeholder="${t('searchPh')}" value="${adminSearch}"
+          oninput="adminSearch=this.value;adminPage=1;loadAdminData().then(renderAdminBody)"/>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>${t('colDate')}</th><th>${t('colFreq')}</th><th>${t('colNote')}</th><th>${t('colComment')}</th><th>${t('colActions')}</th></tr></thead>
+          <tbody>
+            ${adminData.length===0
+              ?`<tr><td colspan="5" style="text-align:center;padding:32px;color:var(--text-light)">${t('noData')}</td></tr>`
+              :adminData.map(r=>`<tr>
+                <td style="white-space:nowrap">${formatDate(r.created_at)}</td>
+                <td style="font-size:12px;color:var(--text-muted)">${freqLabels[r.q1_frequence]||'-'}</td>
+                <td><span style="color:var(--accent);font-weight:600">${r.rating_moyen?parseFloat(r.rating_moyen).toFixed(1)+' / 5':'-'}</span></td>
+                <td style="max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--text-muted)">${r.q14_commentaires||r.q15_ameliorations||'—'}</td>
+                <td><button class="action-btn" onclick="deleteReponse(${r.id})">🗑</button></td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+      ${adminPages>1?`<div class="pagination">
+        <button class="page-btn" ${adminPage<=1?'disabled':''} onclick="adminPage--;loadAdminData().then(renderAdminBody)">${t('prev')}</button>
+        <span style="font-size:13px;color:var(--text-muted)">Page ${adminPage} / ${adminPages} (${adminTotal} réponses)</span>
+        <button class="page-btn" ${adminPage>=adminPages?'disabled':''} onclick="adminPage++;loadAdminData().then(renderAdminBody)">${t('next')}</button>
+      </div>`:''}`;
+  }
+}
+
+async function deleteReponse(id){
+  if(!confirm(t('deleteConfirm')))return;
+  try{await fetch(`${API}/api/admin/reponses/${id}`,{method:'DELETE',headers:{Authorization:`Bearer ${adminToken}`}});}catch{}
+  await loadAdminData();renderAdminBody();
+}
+
+function setSection(s){adminSection=s;renderAdminBody();}
+
+async function doExport(){
+  try{
+    const res=await fetch(`${API}/api/admin/export`,{headers:{Authorization:`Bearer ${adminToken}`}});
+    const blob=await res.blob();
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download=`ebuvette_questionnaires_${Date.now()}.csv`;
+    a.click();
+  }catch{alert('Erreur export — vérifiez que le serveur tourne.');}
+}
+
 renderHeader();
 render();
 </script>
